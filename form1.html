@@ -10,9 +10,77 @@ form1.html 내에 사용할 입력 항목 type
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Checkout example</title>
 </head>
 <body>
-    
+    <h2>Billing address</h2>
+    <form action="/login-process" method="post">
+
+    <div class="form-group">
+        <label for="fname">First name</label><br>
+        <input type="text" id="fname" name="firstname">
+    </div>
+    <div class="form-group">
+        <label for="lname">Last name</label><br>
+        <input type="text" id="lname" name="lastname">
+    </div>
+
+    <div>
+        <label for="username">Username</label><br>
+        <input type="text" id="username" name="username" placeholder="Username">
+    </div>
+    <div>
+        <label for="email">Email (Optional)</label><br>
+        <input type="email" id="email" name="email" placeholder="you@example.com">
+    </div>
+    <div>
+        <label for="address">Address</label><br>
+        <input type="text" id="address" name="1234 Main St">
+    </div>
+    <div>
+        <label for="address2">Address2 </label><br>
+        <input type="text" id="address2" name="Apartment or suite">
+    </div>
+
+    <div>
+        <label for="country">Country</label><br>
+        <select name="country" id="country">
+            <option value="Choose..." selected>Choose...</option>
+            <option value="United States">United States</option>
+        </select>
+    </div>
+    <div>
+        <label for="state">State</label><br>
+        <select name="state" id="state">
+            <option value="Choose..." selected>Choose...</option>
+            <option value="California">California</option>
+        </select>
+    </div>
+    <div>
+        <label for="zip">Zip</label><br>
+        <input type="text" id="zip">
+    </div>
+    <div>
+        <input type="checkbox" id="">
+        <label for="">Shipping address is the same as my billing address</label><br>
+        <input type="checkbox" id="info">
+        <label for="info">Save this information for next time</label><br>
+    </div>
+
+    <h2>Payment</h2>
+    <div>
+        <input type="radio" id="credit" name="payment">
+        <label for="credit"> Credit card</label><br>
+        <input type="radio" id="debit" name="payment">
+        <label for="debit"> Dedit card</label><br>
+        <input type="radio" id="paypal" name="payment">
+        <label for="paypal"> Paypal</label><br>
+    </div>
+        
+
+    <div>
+        <button type="submit">Continue to checkout</button>
+    </div>
+</form>
 </body>
 </html>
