@@ -39,8 +39,19 @@
     }
     .checkbox {
         display: flex;
-        gap: 10px
         align-items: center;
+        gap: 15px;
+        margin-top: 5px;
+    }
+    .checkbox input[type="checkbox"] {
+        width: auto;
+        margin-right: -7px;
+    }
+    .checkbox label {
+        display: inline-block;
+        margin-top: 3px;
+        font-weight: normal;
+        margin-right: 10px;
     }
   </style>
 </head>
@@ -64,19 +75,16 @@
     <label for="female">여성</label>
 
     <!-- 4. 체크박스 -->
+    <label>관심분야:</label>
     <div class="checkbox">
-        <label>관심분야:</label>
-        <div>
-            <input type="checkbox" id="ai" name="interest" value="AI">
-            <label for="ai">AI</label> </div>
-        <div>
-            <input type="checkbox" id="web" name="interest" value="Web">
-            <label for="web">웹 개발</label>
-        </div>
-        <div>
-            <input type="checkbox" id="game" name="interest" value="Game">
-            <label for="game">게임 개발</label>
-        </div>
+      <input type="checkbox" id="ai" name="interest" value="AI">
+      <label for="ai">AI</label>
+
+      <input type="checkbox" id="web" name="interest" value="Web">
+      <label for="web">웹 개발</label>
+
+      <input type="checkbox" id="game" name="interest" value="Game">
+      <label for="game">게임 개발</label>
     </div>
 
     <!-- 5. 드롭다운 -->
