@@ -53,6 +53,25 @@
         font-weight: normal;
         margin-right: 10px;
     }
+    .radio input[type="radio"] {
+      display: none;
+    }
+    .radio label::before {
+      content: '';
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      border: 1.5px solid #45a049; 
+      border-radius: 50%;
+      vertical-align: middle;
+      margin-right: 8px;
+      transition: border-color 0.2s;
+      background: white;
+    }
+    .radio input[type="radio"]:checked + label::before {
+        box-shadow: inset 0 0 0 2px #27992d;
+    }
+
   </style>
 </head>
 <body>
@@ -69,10 +88,12 @@
 
     <!-- 3. 라디오 버튼 -->
     <label>성별:</label>
-    <input type="radio" id="male" name="gender" value="male">
-    <label for="male">남성</label>
-    <input type="radio" id="female" name="gender" value="female">
-    <label for="female">여성</label>
+    <div class="radio">
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">남성</label>
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">여성</label>
+    </div>
 
     <!-- 4. 체크박스 -->
     <label>관심분야:</label>
