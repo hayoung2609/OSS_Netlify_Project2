@@ -67,15 +67,16 @@
           <label for="zip">Zip</label>
           <input type="text" id="zip" name="zip" required>
         </div>
-        
-        <hr>
+
+        <div>
+          <label for="delivery-date">Delivery date <span style="color: #6c757d;">(Optional)</span></label>
+          <input type="date" id="delivery-date" name="delivery_date">
+        </div>
 
         <div>
           <label for="notes">Notes</label>
           <textarea id="notes" name="order_notes" rows="4" placeholder="input requirements" data-max-length="300"></textarea>
         </div>
-
-        <hr>
 
         <div>
           <input type="checkbox" id="shippingAddressSame" class="form-check-input">
@@ -86,8 +87,6 @@
           <input type="checkbox" id="saveInfo" class="form-check-input">
           <label class="form-check-label" for="saveInfo">Save this information for next time</label>
         </div>
-
-        <hr>
 
         <h2>Payment</h2>
 
